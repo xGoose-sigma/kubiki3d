@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кубики 3D — скачать APK</title>
+<style>
+  :root {
+    --bg: #1b2440;
+    --bg2: #233052;
+    --accent: #ffb347;
+    --accent2: #ff8c42;
+    --text: #f4f6fb;
+    --muted: #aab3c8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "PT Sans", Arial, sans-serif;
+    background: linear-gradient(160deg, var(--bg) 0%, var(--bg2) 60%, #2c3a63 100%);
+    color: var(--text);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 24px 16px 48px;
+  }
+  .hero {
+    max-width: 640px;
+    width: 100%;
+    text-align: center;
+    margin-top: 4vh;
+  }
+  .logo {
+    width: 96px; height: 96px;
+    margin: 0 auto 20px;
+  }
+  h1 { font-size: 34px; line-height: 1.15; margin-bottom: 10px; }
+  .tagline { color: var(--muted); font-size: 18px; margin-bottom: 28px; }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: linear-gradient(180deg, var(--accent) 0%, var(--accent2) 100%);
+    color: #2b1a05;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 18px 44px;
+    border-radius: 16px;
+    text-decoration: none;
+    box-shadow: 0 8px 24px rgba(255, 140, 66, .35);
+    transition: transform .15s ease, box-shadow .15s ease;
+  }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(255, 140, 66, .5); }
+  .btn:active { transform: translateY(1px); }
+  .btn:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+  .file-name { margin-top: 14px; color: var(--muted); font-size: 14px; word-break: break-all; }
+  .card {
+    max-width: 640px;
+    width: 100%;
+    background: rgba(255, 255, 255, .06);
+    border: 1px solid rgba(255, 255, 255, .12);
+    border-radius: 18px;
+    padding: 24px;
+    margin-top: 40px;
+  }
+  .card h2 { font-size: 20px; margin-bottom: 14px; }
+  .step { display: flex; gap: 14px; margin-bottom: 14px; align-items: flex-start; }
+  .step:last-child { margin-bottom: 0; }
+  .num {
+    flex: none;
+    width: 32px; height: 32px;
+    border-radius: 50%;
+    background: var(--accent);
+    color: #2b1a05;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+  }
+  .step p { font-size: 16px; line-height: 1.45; }
+  .step b { color: var(--accent); }
+  .warn {
+    margin-top: 20px;
+    padding: 14px 16px;
+    background: rgba(255, 179, 71, .12);
+    border-left: 4px solid var(--accent);
+    border-radius: 8px;
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--muted);
+  }
+  .warn b { color: var(--accent); }
+  .reveal { opacity: 0; transform: translateY(16px); transition: opacity .5s ease, transform .5s ease; }
+  .reveal.show { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } .btn { transition: none; } }
+</style>
+</head>
+<body>
+  <section class="hero">
+    <svg class="logo" viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <rect x="8" y="8" width="80" height="80" rx="16" fill="#ffb347"/>
+      <path d="M48 18 76 32v32L48 78 20 64V32z" fill="#ff8c42"/>
+      <path d="M48 18 76 32 48 46 20 32z" fill="#ffd28a"/>
+      <path d="M48 46 76 32v32L48 78z" fill="#f07b33"/>
+      <path d="M48 46v32L20 64V32z" fill="#e06a28"/>
+    </svg>
+    <h1>Кубики 3D</h1>
+    <p class="tagline">Скачать игру для Android</p>
+    <a class="btn" href="Кубики%203D.apk" download>
+      <svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M12 3v11m0 0 4.5-4.5M12 14l-4.5-4.5" stroke="#2b1a05" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <path d="M4 17.5v1A2.5 2.5 0 0 0 6.5 21h11a2.5 2.5 0 0 0 2.5-2.5v-1" stroke="#2b1a05" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+      </svg>
+      Скачать APK
+    </a>
+    <p class="file-name">Файл: Кубики 3D.apk</p>
+  </section>
+
+  <section class="card reveal" id="steps">
+    <h2>Как установить</h2>
+    <div class="step">
+      <div class="num">1</div>
+      <p>Нажмите <b>«Скачать APK»</b> — игра загрузится на ваш телефон.</p>
+    </div>
+    <div class="step">
+      <div class="num">2</div>
+      <p>Откройте скачанный файл из <b>шторки уведомлений</b> или папки «Загрузки».</p>
+    </div>
+    <div class="step">
+      <div class="num">3</div>
+      <p>Разрешите установку из этого источника и нажмите <b>«Установить»</b>.</p>
+    </div>
+    <div class="warn">
+      <b>Увидели предупреждение «неизвестный источник»?</b> Это нормально: приложение установлено не из магазина. Нажмите «Разрешить» — файл полностью ваш, созданный вами.
+    </div>
+  </section>
+
+<script>
+  const el = document.getElementById('steps');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('show'); io.unobserve(e.target); } });
+    }, { threshold: 0.2 });
+    io.observe(el);
+  } else {
+    el.classList.add('show');
+  }
+</script>
+</body>
+</html>
